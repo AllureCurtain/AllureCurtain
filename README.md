@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
+- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/21) — feat(saas): reconcile Stripe orders and atomic credit ledger
+- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/20) — feat: isolate staging and add real Worker regression gates
 - `2026-11-20` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1248) — fix: use database time for immediate subscription eligibility
 - `2026-11-20` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1246) — feat: opt in to provider-reported streaming billing
 - `2026-11-20` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1245) — fix: accept explicit disabled thinking for reported text billing
 - `2026-11-19` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1242) — feat: reconcile scoped OpenAI supplier statement versions
 - `2026-11-19` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1241) — feat: bounded provider usage recovery and closure
 - `2026-11-19` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1240) — feat: prospectively accepted billing policy versions
-- `2026-11-19` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1239) — feat: source-linked purchased-credit request corrections
-- `2026-11-19` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1238) — feat: explain durable charges with readable receipts
 <!-- END:AUTO:RECENT -->
 
 ## Projects
