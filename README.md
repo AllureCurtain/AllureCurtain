@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/21) — feat(saas): reconcile Stripe orders and atomic credit ledger
-- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/20) — feat: isolate staging and add real Worker regression gates
-- `2026-11-20` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1248) — fix: use database time for immediate subscription eligibility
-- `2026-11-20` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1246) — feat: opt in to provider-reported streaming billing
-- `2026-11-20` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1245) — fix: accept explicit disabled thinking for reported text billing
-- `2026-11-19` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1242) — feat: reconcile scoped OpenAI supplier statement versions
-- `2026-11-19` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1241) — feat: bounded provider usage recovery and closure
-- `2026-11-19` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1240) — feat: prospectively accepted billing policy versions
+- `2026-11-23` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1252) — docs: clarify gateway model onboarding
+- `2026-11-23` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1250) — feat: discover upstream models on business channels
+- `2026-11-23` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1256) — build: bump url, rustix, and lettre for cargo-audit fixes
+- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/34) — fix: retain safe OAuth diagnostics for hosted investigation
+- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/32) — fix: make first deployment work from the configured template
+- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/31) — fix: isolate user cache values from internal configuration
+- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/30) — feat: diagnose hosted OAuth failures with safe request references
+- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/26) — fix: allow Resend's default test sender on staging
 <!-- END:AUTO:RECENT -->
 
 ## Projects
