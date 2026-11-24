@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-11-23` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1252) — docs: clarify gateway model onboarding
-- `2026-11-23` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1250) — feat: discover upstream models on business channels
-- `2026-11-23` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1256) — build: bump url, rustix, and lettre for cargo-audit fixes
-- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/34) — fix: retain safe OAuth diagnostics for hosted investigation
-- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/32) — fix: make first deployment work from the configured template
-- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/31) — fix: isolate user cache values from internal configuration
-- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/30) — feat: diagnose hosted OAuth failures with safe request references
-- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/26) — fix: allow Resend's default test sender on staging
+- `2026-11-24` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/132) — feat: session tags + manage-sessions overlay
+- `2026-11-24` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/131) — feat: quote annotations — select-a-span side questions
+- `2026-11-24` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/130) — feat: workspace file operations + browser filtering
+- `2026-11-24` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/129) — feat: scheduled tasks (cron → session enqueue)
+- `2026-11-24` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/128) — feat: model-predicted follow-up suggestions
+- `2026-11-24` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/127) — feat: plan-approval feedback + step comments
+- `2026-11-24` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/126) — feat(web): context ring segmented breakdown
+- `2026-11-24` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/125) — feat: input card wizard + user-input options
 <!-- END:AUTO:RECENT -->
 
 ## Projects
