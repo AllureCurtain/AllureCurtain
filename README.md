@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/75) — docs: record first-party ReleaseKit validation and staging exception
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/74) — fix: wait for the session before starting checkout
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/72) — fix: keep app navigation accessible on small screens
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/70) — test: make newsletter lease acceptance deterministic
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/68) — docs: record independent monitoring acceptance evidence
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/67) — fix: complete durable newsletter synchronization
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/66) — Complete administrator search and guarded account management
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/65) — feat: add independent monitoring and hosted recovery acceptance
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/155) — fix: require fulfillment configuration before Stripe checkout
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/154) — fix: honor empty optional provider defaults
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/151) — fix: complete independent product portability acceptance
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/150) — feat: compose template capabilities and product presets
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/149) — Preserve reusable environment deployment profiles
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/148) — Configure product catalogs and subscription intervals
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/147) — feat: require explicit production Stripe payment mode
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/146) — fix: enforce shared plan entitlements atomically
 <!-- END:AUTO:RECENT -->
 
 ## Projects
