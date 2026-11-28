@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-11-27` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/168) — test: verify growth providers and fix trigger startup
-- `2026-11-27` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/166) — docs: reconcile merged growth implementation status
-- `2026-11-27` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/165) — feat: add optional Chatwoot support and account isolation
-- `2026-11-27` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/164) — feat: add optional Ghost content publishing
-- `2026-11-27` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/163) — feat: add consent-controlled PostHog conversions
-- `2026-11-27` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/162) — feat: add validated growth content publishing
-- `2026-11-27` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/161) — docs: define growth roadmap and Open SaaS comparison
-- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/155) — fix: require fulfillment configuration before Stripe checkout
+- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/200) — docs: record manual search and AI discovery outcomes
+- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/199) — fix: consolidate reviewed answers and publish database guide
+- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/198) — test: wait for decoded avatar after settings reload
+- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/197) — build: remove unused SVG optimizer and enforce reviewed licenses
+- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/195) — fix: align public content with configured services
+- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/191) — docs: make search and Ghost setup guides actionable
+- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/189) — docs: publish independent Astro and SaaS deployment guide
+- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/186) — Add deployed discovery audits and optional GEO observation workflow
 <!-- END:AUTO:RECENT -->
 
 ## Projects
