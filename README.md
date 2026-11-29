@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/200) — docs: record manual search and AI discovery outcomes
-- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/199) — fix: consolidate reviewed answers and publish database guide
-- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/198) — test: wait for decoded avatar after settings reload
-- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/197) — build: remove unused SVG optimizer and enforce reviewed licenses
-- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/195) — fix: align public content with configured services
-- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/191) — docs: make search and Ghost setup guides actionable
-- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/189) — docs: publish independent Astro and SaaS deployment guide
-- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/186) — Add deployed discovery audits and optional GEO observation workflow
+- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/227) — fix: describe the SaaS homepage in search and social titles
+- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/224) — docs: record practical open-source SEO and GEO tool acceptance
+- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/223) — fix: link legal pages from the default homepage footer
+- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/218) — Publish a measured local adoption case study
+- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/219) — Restore scheduled monitoring after account recovery
+- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/215) — Measure template entry and local adoption milestones
+- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/213) — Improve contrast of homepage feature labels
+- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/212) — Map acquisition intent and compare Cloudflare starter alternatives
 <!-- END:AUTO:RECENT -->
 
 ## Projects
