@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
+- `2026-11-30` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/140) — feat(runtime): add durable multi-agent collaboration
+- `2026-11-30` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/231) — docs: record deployed sitemap follow-up
+- `2026-11-30` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/229) — fix: omit noindex from public sitemap
 - `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/227) — fix: describe the SaaS homepage in search and social titles
 - `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/224) — docs: record practical open-source SEO and GEO tool acceptance
 - `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/223) — fix: link legal pages from the default homepage footer
 - `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/218) — Publish a measured local adoption case study
 - `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/219) — Restore scheduled monitoring after account recovery
-- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/215) — Measure template entry and local adoption milestones
-- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/213) — Improve contrast of homepage feature labels
-- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/212) — Map acquisition intent and compare Cloudflare starter alternatives
 <!-- END:AUTO:RECENT -->
 
 ## Projects
