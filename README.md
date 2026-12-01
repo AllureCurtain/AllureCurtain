@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-11-30` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/140) — feat(runtime): add durable multi-agent collaboration
-- `2026-11-30` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/231) — docs: record deployed sitemap follow-up
-- `2026-11-30` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/229) — fix: omit noindex from public sitemap
-- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/227) — fix: describe the SaaS homepage in search and social titles
-- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/224) — docs: record practical open-source SEO and GEO tool acceptance
-- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/223) — fix: link legal pages from the default homepage footer
-- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/218) — Publish a measured local adoption case study
-- `2026-11-29` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/219) — Restore scheduled monitoring after account recovery
+- `2026-12-01` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1295) — feat: connect a pinned Agentgateway relay with billing conformance
+- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/252) — fix: prepare consented analytics handoffs before navigation
+- `2026-12-01` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1293) — docs: reconcile Cala development completion
+- `2026-12-01` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1291) — fix: preserve locked signing dependencies in CI
+- `2026-12-01` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1292) — fix: validate all four candidate CI shards
+- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/250) — Wait for confirmed analytics consent before acceptance navigation
+- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/248) — Scope public AI retrieval to the two application robots policies
+- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/247) — Isolate secondary browser sessions from shared auth limits
 <!-- END:AUTO:RECENT -->
 
 ## Projects
