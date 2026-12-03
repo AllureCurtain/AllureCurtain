@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-12-01` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1295) — feat: connect a pinned Agentgateway relay with billing conformance
-- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/252) — fix: prepare consented analytics handoffs before navigation
-- `2026-12-01` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1293) — docs: reconcile Cala development completion
-- `2026-12-01` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1291) — fix: preserve locked signing dependencies in CI
-- `2026-12-01` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1292) — fix: validate all four candidate CI shards
-- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/250) — Wait for confirmed analytics consent before acceptance navigation
-- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/248) — Scope public AI retrieval to the two application robots policies
-- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/247) — Isolate secondary browser sessions from shared auth limits
+- `2026-12-03` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1306) — test: isolate required Compose environment refusals
+- `2026-12-02` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1303) — feat: serve one Chat model across OpenAI and Anthropic channels
+- `2026-12-02` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1301) — feat: compare complete Agentgateway and Rig integration
+- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/262) — docs: record the tested guide search deployment and public queries
+- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/260) — fix: resolve the guide identity before the first product pageview
+- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/261) — docs: start new projects from the public npm creator
+- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/258) — feat: expose scoped agent search on the guides host
+- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/257) — feat: package the standalone project creator
 <!-- END:AUTO:RECENT -->
 
 ## Projects
