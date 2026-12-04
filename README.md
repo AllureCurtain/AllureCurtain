@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-12-03` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1306) — test: isolate required Compose environment refusals
-- `2026-12-02` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1303) — feat: serve one Chat model across OpenAI and Anthropic channels
-- `2026-12-02` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1301) — feat: compare complete Agentgateway and Rig integration
-- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/262) — docs: record the tested guide search deployment and public queries
-- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/260) — fix: resolve the guide identity before the first product pageview
-- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/261) — docs: start new projects from the public npm creator
-- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/258) — feat: expose scoped agent search on the guides host
-- `2026-12-02` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/257) — feat: package the standalone project creator
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/157) — fix(cli): expose canonical JSONL and accurate execution exit codes
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/156) — fix(state): require redacted durable artifacts before publishing completion
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/155) — fix(api): reject untrusted loopback request authorities
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/149) — fix(cli): keep the offline fake model free of provider credential resolution
+- `2026-12-03` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1310) — docs: record frozen relay candidate acceptance
+- `2026-12-03` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/266) — chore: bump create-sextant to 0.1.1 pinned to v0.1.0 (#265)
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/134) — test: verify generation storage recovery and record backend acceptance
+- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/24) — test(auth): verify email and password recovery on Workers
 <!-- END:AUTO:RECENT -->
 
 ## Projects
