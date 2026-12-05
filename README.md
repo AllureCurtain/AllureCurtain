@@ -1,7 +1,7 @@
 <h1 align="center">Yao</h1>
 
 <p align="center">
-  <strong>Local-first developer tools in Rust · Git infrastructure contributor</strong>
+  <strong>Local-first AI agent & developer tools in Rust · Open-source contributor</strong>
 </p>
 
 <!-- BEGIN:AUTO:BADGES -->
@@ -67,6 +67,8 @@ _Most recently merged pull requests across the projects I work in._
 | Project | What it is | Stack |
 |---|---|---|
 | **[rove](https://github.com/AllureCurtain/rove)** | A local-first coding agent you can inspect, interrupt, resume, and trust. One durable runtime behind Desktop, Web, CLI, and API. | Rust · Tauri · Next.js |
+| **[oxsum](https://github.com/AllureCurtain/oxsum)** | Self-hosted, verifiable billing for AI APIs: reserve-then-settle credits, double-entry ledger, Merkle transparency log, and OpenAI-compatible gateway. | Rust · PostgreSQL · React |
+| **[sextant](https://github.com/AllureCurtain/sextant)** | Open-source (MIT) Cloudflare-native SaaS starter (`create-sextant` on npm) pairing TanStack Start + Hono with an independent Astro SEO/GEO site. | TypeScript · Cloudflare · Astro |
 | **[klip](https://github.com/AllureCurtain/klip)** | Windows clipboard manager — text, images, and files with full-text search, offline OCR, and privacy controls. | Rust · Tauri |
 | **[aipop](https://github.com/AllureCurtain/aipop)** | Chrome MV3 extension for selection-based AI: translate, explain, and stream page summaries. Least-privilege, injected on demand. | TypeScript |
 | **[narro](https://github.com/AllureCurtain/narro)** | Tech news reader organised into category leaderboards, with read tracking, noise filtering, and AI daily briefings. | TypeScript |
