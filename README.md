@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/157) — fix(cli): expose canonical JSONL and accurate execution exit codes
-- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/156) — fix(state): require redacted durable artifacts before publishing completion
-- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/155) — fix(api): reject untrusted loopback request authorities
-- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/149) — fix(cli): keep the offline fake model free of provider credential resolution
-- `2026-12-03` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1310) — docs: record frozen relay candidate acceptance
-- `2026-12-03` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/266) — chore: bump create-sextant to 0.1.1 pinned to v0.1.0 (#265)
-- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/134) — test: verify generation storage recovery and record backend acceptance
-- `2026-11-22` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/24) — test(auth): verify email and password recovery on Workers
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/174) — feat(memory): integrate governed durable memory and skill review
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/171) — feat(runtime): persist bounded turn checkpoints and operator rollback
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/177) — test(web): await persisted theme before hosted reload
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/170) — feat(runtime): persist scoped operator approvals across CLI and Web
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/176) — fix(web): focus the selected session after drawer close commits
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/169) — feat(runtime): bounded policy-controlled web retrieval
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/168) — feat(runtime): apply bounded multi-file patches through shared safety paths
+- `2026-12-04` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/175) — fix(web): settle the final transcript anchor frame
 <!-- END:AUTO:RECENT -->
 
 ## Projects
