@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
+- `2026-12-10` · [xcomptek/awesome-saas-boilerplates](https://github.com/xcomptek/awesome-saas-boilerplates/pull/282) — Add Sextant to React / Other
+- `2026-12-10` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/269) — feat: add Creem MoR payment provider, Stripe promo/invoice flags, and CLI support
+- `2026-12-10` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/271) — feat: add DESIGN.md spec, self-hosted fonts, and dual-theme design system for content app
+- `2026-12-10` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/270) — feat: add Latin multi-locale i18n (en/es/fr), LocaleSwitcher, and localized blog overrides
+- `2026-12-10` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/268) — feat: add shared email layout, verification template, and Better Auth magic link
+- `2026-12-10` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/267) — chore: add workspace doctor, schema parity check, monitor cadence, and agent discovery audit
 - `2026-12-06` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1324) — feat(web): Request Logs slide-over drawer and complete zh-CN localization audit
 - `2026-12-06` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1323) — feat(web): multi-rail merchant setup, batch redemptions, crypto ops, and unified topup
-- `2026-12-06` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1322) — feat(web): Business margin overview, bulk markup pricing, and channel health
-- `2026-12-06` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1321) — feat(web): customer nav consolidation, public pricing catalog, and client connect
-- `2026-12-06` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1320) — docs: close commercial-v2 backend documentation and local acceptance
-- `2026-12-06` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1318) — feat: direct non-custodial EVM rail, NOWPayments IPN, and Solana simple mode
-- `2026-12-06` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/187) — feat(web): adopt Interactive Canvas workbench UI (Task 57 Batch 5b)
-- `2026-12-06` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1317) — feat: add Creem, Dodo Payments, EPay rails and Stripe railOptions
 <!-- END:AUTO:RECENT -->
 
 ## Projects
