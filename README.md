@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
+- `2026-12-14` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1333) — fix: support separate origins in the embedded application
+- `2026-12-14` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/188) — feat(product): add isolated Git sessions and pilot-gated repository batches
+- `2026-12-14` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1337) — build: coordinate metrics facade and Prometheus exporter upgrade
 - `2026-12-13` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1336) — fix: align provider and recovery rehearsals with Cala and Agentgateway
 - `2026-12-13` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1338) — fix: complete isolated commercial portal acceptance and recovery states
 - `2026-12-13` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1330) — fix: restore operator acceptance after the gateway split
 - `2026-12-13` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/274) — feat: apply Alabaster Ceramic and Pure Obsidian design system across SaaS UI with check:design CI gate
 - `2026-12-13` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/272) — feat: add SSE streaming chat, task deletion, and modular Hono API routes
-- `2026-12-10` · [xcomptek/awesome-saas-boilerplates](https://github.com/xcomptek/awesome-saas-boilerplates/pull/282) — Add Sextant to React / Other
-- `2026-12-10` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/269) — feat: add Creem MoR payment provider, Stripe promo/invoice flags, and CLI support
-- `2026-12-10` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/271) — feat: add DESIGN.md spec, self-hosted fonts, and dual-theme design system for content app
 <!-- END:AUTO:RECENT -->
 
 ## Projects
