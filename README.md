@@ -52,6 +52,7 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
+- `2026-12-16` · [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare/pull/319) — Add Sextant to 脚手架
 - `2026-12-15` · [Balastrong/awesome-tanstack-start](https://github.com/Balastrong/awesome-tanstack-start/pull/24) — Add Sextant to Boilerplates/Starters
 - `2026-12-15` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/189) — docs(ui): outline GPUI feasibility and migration checks for Desktop and Web
 - `2026-12-14` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1333) — fix: support separate origins in the embedded application
@@ -59,7 +60,6 @@ _Most recently merged pull requests across the projects I work in._
 - `2026-12-14` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1337) — build: coordinate metrics facade and Prometheus exporter upgrade
 - `2026-12-13` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1336) — fix: align provider and recovery rehearsals with Cala and Agentgateway
 - `2026-12-13` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1338) — fix: complete isolated commercial portal acceptance and recovery states
-- `2026-12-13` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1330) — fix: restore operator acceptance after the gateway split
 <!-- END:AUTO:RECENT -->
 
 ## Projects
