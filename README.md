@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-12-17` · [AllureCurtain/coding-standard](https://github.com/AllureCurtain/coding-standard/pull/1) — feat: add multi-agent standard, commit rules, and conventions CI
-- `2026-12-16` · [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare/pull/319) — Add Sextant to 脚手架
-- `2026-12-15` · [Balastrong/awesome-tanstack-start](https://github.com/Balastrong/awesome-tanstack-start/pull/24) — Add Sextant to Boilerplates/Starters
-- `2026-12-15` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/189) — docs(ui): outline GPUI feasibility and migration checks for Desktop and Web
-- `2026-12-14` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1333) — fix: support separate origins in the embedded application
-- `2026-12-14` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/188) — feat(product): add isolated Git sessions and pilot-gated repository batches
-- `2026-12-14` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1337) — build: coordinate metrics facade and Prometheus exporter upgrade
-- `2026-12-13` · [AllureCurtain/oxsum](https://github.com/AllureCurtain/oxsum/pull/1336) — fix: align provider and recovery rehearsals with Cala and Agentgateway
+- `2026-12-17` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/277) — docs: align Round 8 guides, TODO index, and README preview screenshots
+- `2026-12-17` · [AllureCurtain/coding-standard](https://github.com/AllureCurtain/coding-standard/pull/2) — docs: clarify Antigravity global rules path in STANDARD.md
+- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/184) — test: bound generation ban acceptance beyond queue batching
+- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/99) — fix: reject stale servers in isolated acceptance runs
+- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/70) — test: make newsletter lease acceptance deterministic
+- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/233) — Clarify SEO metadata and connect the SaaS homepage to guides
+- `2026-11-27` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/170) — Fix growth provider dispatch and event ordering from real acceptance
+- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/151) — fix: complete independent product portability acceptance
 <!-- END:AUTO:RECENT -->
 
 ## Projects
