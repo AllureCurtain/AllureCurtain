@@ -52,6 +52,7 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
+- `2026-12-19` · [ZSeven-W/craft-flow](https://github.com/ZSeven-W/craft-flow/pull/17) — fix(flow): accept zh-CN "直接撰写提示词" chat prompt placeholder
 - `2026-12-17` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/277) — docs: align Round 8 guides, TODO index, and README preview screenshots
 - `2026-12-17` · [AllureCurtain/coding-standard](https://github.com/AllureCurtain/coding-standard/pull/2) — docs: clarify Antigravity global rules path in STANDARD.md
 - `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/184) — test: bound generation ban acceptance beyond queue batching
@@ -59,7 +60,6 @@ _Most recently merged pull requests across the projects I work in._
 - `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/70) — test: make newsletter lease acceptance deterministic
 - `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/233) — Clarify SEO metadata and connect the SaaS homepage to guides
 - `2026-11-27` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/170) — Fix growth provider dispatch and event ordering from real acceptance
-- `2026-11-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/151) — fix: complete independent product portability acceptance
 <!-- END:AUTO:RECENT -->
 
 ## Projects
