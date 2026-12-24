@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-12-22` · [AllureCurtain/paykeel](https://github.com/AllureCurtain/paykeel/pull/3) — feat: add multi-provider routers, zero-downtime key rotation, and Stripe invoiceCreation
-- `2026-12-19` · [ZSeven-W/craft-flow](https://github.com/ZSeven-W/craft-flow/pull/17) — fix(flow): accept zh-CN "直接撰写提示词" chat prompt placeholder
-- `2026-12-17` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/277) — docs: align Round 8 guides, TODO index, and README preview screenshots
-- `2026-12-17` · [AllureCurtain/coding-standard](https://github.com/AllureCurtain/coding-standard/pull/2) — docs: clarify Antigravity global rules path in STANDARD.md
-- `2026-11-28` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/184) — test: bound generation ban acceptance beyond queue batching
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/99) — fix: reject stale servers in isolated acceptance runs
-- `2026-11-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/70) — test: make newsletter lease acceptance deterministic
-- `2026-12-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/233) — Clarify SEO metadata and connect the SaaS homepage to guides
+- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/32) — fix(core): iterate UTF-8 char\_indices in curl-parse short flags
+- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/31) — fix(wix): use ASCII hyphen in Package Description for code page 1252
+- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/30) — fix(release): fix macOS lipo invocation, Windows WiX version arg, and Python 3.10 verify script
+- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/29) — feat(gpui): add interactive file/document and image preview views
+- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/28) — build,docs: add Homebrew, Scoop, and Winget manifests with checksum updater script
+- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/27) — feat(gpui): consolidate tab state with LRU eviction, secret-redacted history replay, and project recipes
+- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/26) — feat(cli): emit MCP EmbeddedResource binary outputs and add ferkit recipes subcommand
+- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/25) — feat(core): split heavy optional features and add .ferkit/recipes discovery
 <!-- END:AUTO:RECENT -->
 
 ## Projects
