@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/32) — fix(core): iterate UTF-8 char\_indices in curl-parse short flags
-- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/31) — fix(wix): use ASCII hyphen in Package Description for code page 1252
-- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/30) — fix(release): fix macOS lipo invocation, Windows WiX version arg, and Python 3.10 verify script
-- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/29) — feat(gpui): add interactive file/document and image preview views
-- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/28) — build,docs: add Homebrew, Scoop, and Winget manifests with checksum updater script
-- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/27) — feat(gpui): consolidate tab state with LRU eviction, secret-redacted history replay, and project recipes
-- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/26) — feat(cli): emit MCP EmbeddedResource binary outputs and add ferkit recipes subcommand
-- `2026-12-24` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/25) — feat(core): split heavy optional features and add .ferkit/recipes discovery
+- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/306) — docs: finalize pre-release CHANGELOG, docs accuracy, deploy-cli exclusions, /docs/api polish, and live…
+- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/304) — feat: complete Admin UserDetailSheet tabs, CreditAdjustDialog code well, governance E2E, and PG pool guards
+- `2026-12-25` · [AllureCurtain/paykeel](https://github.com/AllureCurtain/paykeel/pull/6) — feat: add visual mock checkout simulator, DX helpers, subscription resume/update, Node adapters, and…
+- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/302) — fix: sanitize deploy-cli exports, add Alipay/WeChat/PostHog support, trim CI redundancy, and align content…
+- `2026-12-25` · [AllureCurtain/coding-standard](https://github.com/AllureCurtain/coding-standard/pull/3) — refactor(template): streamline AGENTS.md and check commit bodies
+- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/300) — refactor: deduplicate admin control plane, prune dead code and unused deps, and consolidate docs
+- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/298) — fix: harden WeChat/Creem refunds, Admin CLI profiles, CSRF origins, redirects, and OpenAPI
+- `2026-12-24` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/296) — feat: build Admin Governance UI, user credit lots and redemption UI, and governance E2E
 <!-- END:AUTO:RECENT -->
 
 ## Projects
