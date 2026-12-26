@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/306) — docs: finalize pre-release CHANGELOG, docs accuracy, deploy-cli exclusions, /docs/api polish, and live…
-- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/304) — feat: complete Admin UserDetailSheet tabs, CreditAdjustDialog code well, governance E2E, and PG pool guards
-- `2026-12-25` · [AllureCurtain/paykeel](https://github.com/AllureCurtain/paykeel/pull/6) — feat: add visual mock checkout simulator, DX helpers, subscription resume/update, Node adapters, and…
-- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/302) — fix: sanitize deploy-cli exports, add Alipay/WeChat/PostHog support, trim CI redundancy, and align content…
-- `2026-12-25` · [AllureCurtain/coding-standard](https://github.com/AllureCurtain/coding-standard/pull/3) — refactor(template): streamline AGENTS.md and check commit bodies
-- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/300) — refactor: deduplicate admin control plane, prune dead code and unused deps, and consolidate docs
-- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/298) — fix: harden WeChat/Creem refunds, Admin CLI profiles, CSRF origins, redirects, and OpenAPI
-- `2026-12-24` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/296) — feat: build Admin Governance UI, user credit lots and redemption UI, and governance E2E
+- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/316) — refactor: enforce type-aware ESLint, erasable TS, unified package typechecks, and native TS admin-cli
+- `2026-12-26` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/47) — refactor!: adopt the FerKit Rust style guide and make core enums extensible
+- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/313) — chore: trim unused vendored Paykeel tarballs and depend directly on consumed @paykeel sub-packages
+- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/315) — docs: align in-app SaaS /docs and /docs/billing pages with current capabilities
+- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/314) — ci: parallelize workflow jobs, make product CI database-aware, and exclude template archives from exports
+- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/308) — feat: reposition Sextant as an Agent-Native Cloudflare SaaS Starter across README, homepage, Agent Ops…
+- `2026-12-25` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/46) — docs: fix SKILL.md overrides schema and reposition docs for AI agent workflows
+- `2026-12-25` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/45) — feat(mcp): add zero-leak Airlock tools and Recipe v2 gate evaluation
 <!-- END:AUTO:RECENT -->
 
 ## Projects
