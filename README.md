@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
-- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/316) — refactor: enforce type-aware ESLint, erasable TS, unified package typechecks, and native TS admin-cli
+- `2026-12-27` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/190) — docs(ui): propose a shared task workflow for approvals, drafts and review
+- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/326) — chore: bump create-sextant to 0.3.0 pinned to v0.3.0
+- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/325) — chore: prepare v0.3.0 release changelog
+- `2026-12-26` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/191) — feat(web): improve shared task controls and navigation
+- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/323) — ci: add release parity check script and automated GitHub release workflow
+- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/322) — docs: productize README, unify onboarding docs, refresh ofyao.com screenshots, and document Paykeel provenance
+- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/321) — feat: unified pnpm dev launcher, tailored downstream README/AGENTS export, and guided create UX
 - `2026-12-26` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/47) — refactor!: adopt the FerKit Rust style guide and make core enums extensible
-- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/313) — chore: trim unused vendored Paykeel tarballs and depend directly on consumed @paykeel sub-packages
-- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/315) — docs: align in-app SaaS /docs and /docs/billing pages with current capabilities
-- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/314) — ci: parallelize workflow jobs, make product CI database-aware, and exclude template archives from exports
-- `2026-12-25` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/308) — feat: reposition Sextant as an Agent-Native Cloudflare SaaS Starter across README, homepage, Agent Ops…
-- `2026-12-25` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/46) — docs: fix SKILL.md overrides schema and reposition docs for AI agent workflows
-- `2026-12-25` · [AllureCurtain/ferkit](https://github.com/AllureCurtain/ferkit/pull/45) — feat(mcp): add zero-leak Airlock tools and Recipe v2 gate evaluation
 <!-- END:AUTO:RECENT -->
 
 ## Projects
