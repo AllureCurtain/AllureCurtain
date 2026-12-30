@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
+- `2026-12-30` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/327) — feat(billing): support concurrent multi-provider payment routing and QR checkout modal
+- `2026-12-30` · [AllureCurtain/paykeel](https://github.com/AllureCurtain/paykeel/pull/8) — feat(core): add zero-dependency QR SVG encoder and router channel eligibility filter
 - `2026-12-28` · [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare/pull/467) — Update Sextant's demo URL
 - `2026-12-28` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/197) — feat(bench): report token usage and latency for coding evaluations
 - `2026-12-28` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/196) — fix(models): record cached prompt usage from chat providers
 - `2026-12-28` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/195) — feat(gpui): add a native conversation client backed by the embedded API
 - `2026-12-28` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/194) — feat(gpui): add an isolated Desktop and Web feasibility probe
 - `2026-12-27` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/190) — docs(ui): propose a shared task workflow for approvals, drafts and review
-- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/326) — chore: bump create-sextant to 0.3.0 pinned to v0.3.0
-- `2026-12-26` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/325) — chore: prepare v0.3.0 release changelog
 <!-- END:AUTO:RECENT -->
 
 ## Projects
