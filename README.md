@@ -52,14 +52,14 @@ Git note object parsing and generation, plus abstracting the HTTP and SSH protoc
 <!-- BEGIN:AUTO:RECENT -->
 _Most recently merged pull requests across the projects I work in._
 
+- `2027-01-02` · [AllureCurtain/paykeel](https://github.com/AllureCurtain/paykeel/pull/10) — fix(core): translate redirect 'error' to 'manual' for default Cloudflare Workers compatibility
+- `2027-01-02` · [AllureCurtain/paykeel](https://github.com/AllureCurtain/paykeel/pull/9) — feat(examples): complete end-to-end checkout, atomic settlement, and reconciliation in Cloudflare and…
+- `2027-01-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/336) — Document concurrent multi-provider checkout
+- `2027-01-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/335) — Keep the guide header within the viewport after rebranding
+- `2027-01-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/334) — Scope growth browser acceptance to the generated product
+- `2027-01-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/333) — Guide generated projects to a working first local product preview
+- `2027-01-01` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/331) — Verify the public create-sextant version and pinned template at release time
 - `2026-12-30` · [AllureCurtain/sextant](https://github.com/AllureCurtain/sextant/pull/327) — feat(billing): support concurrent multi-provider payment routing and QR checkout modal
-- `2026-12-30` · [AllureCurtain/paykeel](https://github.com/AllureCurtain/paykeel/pull/8) — feat(core): add zero-dependency QR SVG encoder and router channel eligibility filter
-- `2026-12-28` · [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare/pull/467) — Update Sextant's demo URL
-- `2026-12-28` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/197) — feat(bench): report token usage and latency for coding evaluations
-- `2026-12-28` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/196) — fix(models): record cached prompt usage from chat providers
-- `2026-12-28` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/195) — feat(gpui): add a native conversation client backed by the embedded API
-- `2026-12-28` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/194) — feat(gpui): add an isolated Desktop and Web feasibility probe
-- `2026-12-27` · [AllureCurtain/rove](https://github.com/AllureCurtain/rove/pull/190) — docs(ui): propose a shared task workflow for approvals, drafts and review
 <!-- END:AUTO:RECENT -->
 
 ## Projects
